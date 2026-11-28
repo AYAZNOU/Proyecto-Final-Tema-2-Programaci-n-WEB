@@ -1,0 +1,131 @@
+
+/* ESTILOS GENERALES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 45px 8%;
+    background-color: #f4eee4;
+    color: #263746;
+    font-family: Georgia, "Times New Roman", serif;
+    line-height: 1.7;
+}
+
+/* TITULOS */
+h1 {
+    margin: 0 auto 20px;
+    max-width: 900px;
+    padding: 35px 25px;
+    background-color: #172f46;
+    color: #f7f0e5;
+    text-align: center;
+    font-size: 42px;
+    letter-spacing: 1px;
+    border-radius: 14px;
+}
+
+h2 {
+    margin-top: 48px;
+    margin-bottom: 14px;
+    padding-bottom: 9px;
+    color: #173b55;
+    font-size: 28px;
+    border-bottom: 2px solid #c9ad83;
+}
+
+h3 {
+    margin-top: 25px;
+    margin-bottom: 5px;
+    color: #8a6746;
+    font-size: 21px;
+}
+
+h4 {
+    padding: 22px 25px;
+    background-color: #e7dccb;
+    color: #34495a;
+    font-size: 18px;
+    font-weight: normal;
+    border-left: 5px solid #b58b5b;
+    border-radius: 8px;
+}
+
+/* TEXTOS */
+p {
+    max-width: 950px;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.introduccion {
+    max-width: 850px;
+    margin: 25px auto 30px;
+    color: #52616c;
+    text-align: center;
+    font-size: 19px;
+}
+
+/* IMAGENES */
+img {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    max-height: 420px;
+    margin: 28px auto;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 7px 20px rgba(23, 47, 70, 0.13);
+}
+
+/* LISTAS */
+ul, ol {
+    max-width: 900px;
+    padding: 22px 30px 22px 52px;
+    background-color: #fffaf2;
+    border-radius: 12px;
+}
+
+li {
+    padding: 5px 0;
+    font-size: 17px;
+}
+
+/* ENLACES */
+a {
+    display: inline-block;
+    margin: 12px 0;
+    padding: 12px 21px;
+    background-color: #173b55;
+    color: #fffaf2;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: background-color 0.2s ease;
+}
+
+a:hover {
+    background-color: #9a7652;
+}
+
+/* ADAPTACION A PANTALLAS PEQUEÑAS */
+@media (max-width: 650px) {
+    body {
+        padding: 22px 6%;
+    }
+
+    h1 {
+        padding: 25px 15px;
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    p, li {
+        font-size: 16px;
+    }
+}
+
